@@ -1,0 +1,20 @@
+# Consistencia de texto y binarios en Git
+* text=auto eol=lf
+
+# Archivos que deben conservar formato CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binarios comunes
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
